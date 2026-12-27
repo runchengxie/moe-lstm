@@ -71,7 +71,7 @@ Price fields must already be numbers. A `$` prefix or a thousands separator is r
 
 The label on session `t` is `1` when the close-to-close return from `t` to `t+1` is above `0.2%` (`THRESHOLD = 0.002`). A return equal to `0.2%` is `0`. How that label is used in the split and the backtest is in [Training and backtest](training.md).
 
-AlgoSeek US equity bars are not this schema. Map one row per session onto these names in a separate file and write the date as `%m/%d/%Y` (session date to `Date`, open, high, low, and close to `Open`, `High`, `Low`, and `Close/Last`). This script does not rename vendor columns.
+Some US equity bar files use a different schema. Map one row per session onto these names in a separate file and write the date as `%m/%d/%Y` (session date to `Date`, open, high, low, and close to `Open`, `High`, `Low`, and `Close/Last`). This script does not rename vendor columns.
 
 ```bash
 export MOE_DATA_CSV=/path/to/bars.csv
