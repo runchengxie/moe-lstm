@@ -239,8 +239,8 @@ export const copy = {
       "`uv sync` installs from `pyproject.toml` and `uv.lock`. Smoke and unit CI use `uv sync --frozen`. There is no `requirements.txt`. The longer setup note is in `docs/setup.md`.",
     ),
     vendor: L(
-      "`docs/data.zh-CN.md` 写着 AlgoSeek 美股 bar 用另一套列名。在单独的文件里映射成这五列。Hive 分钟 Parquet 是 main 上的另一条路径。加载器把分钟字段收成这些日线列。Parquet 根目录空着时，脚本读 CSV。",
-      "`docs/data.md` says AlgoSeek US equity bars use other column names. Map them onto these five columns in a separate file. Hive minute Parquet is another path already on main. The loader rolls minute fields up to these daily columns. When the Parquet root is empty, the script reads CSV.",
+      "`docs/data.zh-CN.md` 写着 部分美股行情文件使用不同的列名。在单独的文件里映射成这五列。Hive 分钟 Parquet 是 main 上的另一条路径。加载器把分钟字段收成这些日线列。Parquet 根目录空着时，脚本读 CSV。",
+      "`docs/data.md` says some US equity bar files use different column names. Map them onto these five columns in a separate file. Hive minute Parquet is another path already on main. The loader rolls minute fields up to these daily columns. When the Parquet root is empty, the script reads CSV.",
     ),
     defaultUrl: L(
       "默认 CSV URL 在 2026-11-05 返回 HTTP 404，2026-11-06 再查仍是 404。",
